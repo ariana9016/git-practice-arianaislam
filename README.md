@@ -1,4 +1,4 @@
-\# Git Practice Project
+\# Git \& GitHub Practice Project
 
 
 
@@ -6,11 +6,11 @@
 
 
 
-Name: Ariana Islam
+\*\*Name:\*\* Ariana Islam
 
 
 
-\## About
+\## About the Project
 
 
 
@@ -18,7 +18,13 @@ This project was created to practice Git and GitHub.
 
 
 
-It demonstrates:
+\## Features
+
+
+
+This project demonstrates:
+
+
 
 \- Git repositories
 
@@ -29,4 +35,22 @@ It demonstrates:
 \- Git merging
 
 \- Python programming
+
+\- Basic calculator functions
+
+
+
+\## Project Structure
+
+
+
+\- `README.md`
+
+\- `.gitignore`
+
+\- `src/main.py`
+
+\- `src/utils.py`
+
+\- `docs/project-description.md`
 
